@@ -6,9 +6,29 @@ import project4 from "../assets/projects/Untitled-1.png";
 import project5 from "../assets/projects/Untitled-2.png";
 import project6 from "../assets/projects/Video Project.mp4";
 
-export const HERO_CONTENT = `I'm Dilmina Thakshila, a creative multimedia designer with a strong passion for visual storytelling and digital art. I specialize in modern, clean, and impactful designs—ranging from branding, motion graphics, creative edits, and visual concepts. I always try to combine creativity and technical skills to produce work that feels fresh, meaningful, and visually powerful.`;
+export const HERO_CONTENT = `Hi, I'm Dilmina Thakshila, a student of the University of Sri Jayewardenepura, currently pursuing a BICT degree with a specialization in Multimedia. I'm passionate about creative design, motion graphics, branding, and visual content creation.
 
-export const ABOUT_TEXT = `Hi, I'm Dilmina Thakshila, currently studying BICT at the University of Sri Jayewardenepura, specializing in Multimedia. I'm passionate about creative design, motion graphics, branding, and visual content creation.
+I'm originally from Embilipitiya, and ever since I was young, I've been deeply interested in art, creativity, and digital media. Today, I bring that passion into my work by exploring different styles, experimenting with colors, lighting, textures, and motion to create unique and expressive designs.
+
+I enjoy working on projects such as:
+
+Motion graphic animations
+
+Branding & logo design
+
+Creative social media visuals
+
+Poster & flyer design
+
+Visual effects–based edits
+
+Digital art concepts
+
+I always aim to turn ideas into strong visuals with a clean aesthetic and modern feel. Every project is a chance for me to improve, try something new, and push my creativity forward.
+
+My goal is to become a versatile multimedia designer who can deliver high-quality, visually stunning work that connects with people and leaves a lasting impression.`;
+
+export const ABOUT_TEXT = `Hi, I'm Dilmina Thakshila, a student of the University of Sri Jayewardenepura, currently pursuing a BICT degree with a specialization in Multimedia. I'm passionate about creative design, motion graphics, branding, and visual content creation.
 
 I'm originally from Embilipitiya, and ever since I was young, I've been deeply interested in art, creativity, and digital media. Today, I bring that passion into my work by exploring different styles, experimenting with colors, lighting, textures, and motion to create unique and expressive designs.
 

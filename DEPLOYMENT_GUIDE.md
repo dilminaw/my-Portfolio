@@ -169,3 +169,4 @@ If you face any issues:
 2. Check browser console for runtime errors
 3. Verify all file paths are correct
 4. Make sure all dependencies are installed: `npm install`
+
