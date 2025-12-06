@@ -16,3 +16,4 @@ const ThreadsIcon = ({ className }) => {
 };
 
 export default ThreadsIcon;
+
