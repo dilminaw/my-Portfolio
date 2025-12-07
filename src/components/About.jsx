@@ -1,6 +1,5 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { ABOUT_TEXT } from "../constants";
 import { 
   FaFileAlt,
   FaVideo,
@@ -47,21 +46,6 @@ const About = () => {
     <section id="about" className="min-h-screen flex items-center justify-center relative z-10 py-8 sm:py-12 md:py-20">
       <div className="container mx-auto px-4 sm:px-6 md:px-8">
         <div className="max-w-6xl mx-auto">
-          {/* Description Section */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2, type: "spring", stiffness: 100 }}
-            className="mb-6 sm:mb-8 md:mb-12"
-          >
-            <motion.p
-              className="text-sm sm:text-base md:text-lg lg:text-xl text-stone-400 leading-relaxed sm:leading-loose text-center max-w-4xl mx-auto px-3 sm:px-4 md:px-6 whitespace-pre-line"
-            >
-              {ABOUT_TEXT}
-            </motion.p>
-          </motion.div>
-
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -84,23 +68,28 @@ const About = () => {
                 return (
                   <motion.div
                     key={index}
-                    initial={{ opacity: 0, scale: 0 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
+                    initial={{ opacity: 0, scale: 0.8, y: 20 }}
+                    whileInView={{ opacity: 1, scale: 1, y: 0 }}
                     viewport={{ once: true }}
                     animate={{
-                      y: [0, -15, 0],
+                      y: [0, -10, 0],
                     }}
                     transition={{ 
-                      opacity: { duration: 0.5, delay: item.delay },
-                      scale: { duration: 0.5, delay: item.delay, type: "spring" },
+                      opacity: { duration: 0.6, delay: item.delay },
+                      scale: { duration: 0.6, delay: item.delay, type: "spring", stiffness: 100 },
                       y: {
-                        duration: 3,
+                        duration: 4,
                         repeat: Infinity,
-                        delay: item.delay * 2,
+                        delay: item.delay * 1.5,
                         ease: "easeInOut",
                       }
                     }}
-                    whileHover={{ scale: 1.1, rotate: 5 }}
+                    whileHover={{ 
+                      scale: 1.15, 
+                      rotate: 5,
+                      y: -5,
+                      transition: { duration: 0.3 }
+                    }}
                     className="flex flex-col items-center justify-center p-4 sm:p-6 bg-stone-900/50 backdrop-blur-sm border border-stone-800 rounded-lg hover:border-stone-600 transition-colors cursor-default"
                   >
                     <IconComponent className="text-3xl sm:text-4xl md:text-5xl text-white mb-2 sm:mb-3" />

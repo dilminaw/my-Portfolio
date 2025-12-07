@@ -93,7 +93,7 @@ const Hero = () => {
                   repeat: Infinity,
                   ease: "easeInOut",
                 }}
-                className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-xl md:blur-2xl"
+                className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-xl md:blur-2xl lg:blur-3xl"
               ></motion.div>
               <motion.img
                 initial={{ scale: 0 }}
@@ -101,7 +101,7 @@ const Hero = () => {
                 transition={{ duration: 0.5, delay: 0.5, type: "spring" }}
                 src={profileImage}
                 alt="Profile"
-                className="relative w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full object-cover border-4 border-stone-700 shadow-2xl"
+                className="relative w-44 h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-72 lg:h-72 rounded-full object-cover border-4 border-stone-700 shadow-2xl"
               />
             </div>
           </motion.div>
