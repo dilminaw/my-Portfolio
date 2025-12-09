@@ -12,6 +12,23 @@ const Hero = () => {
     }
   };
 
+  const handleDownloadResume = (e) => {
+    e.preventDefault();
+    try {
+      const link = document.createElement('a');
+      link.href = '/resume.pdf';
+      link.download = 'Dilmina_Thakshila_Resume.pdf';
+      link.target = '_blank';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    } catch (error) {
+      console.error('Error downloading resume:', error);
+      // Fallback: open in new tab if download fails
+      window.open('/resume.pdf', '_blank');
+    }
+  };
+
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative z-10 py-12 md:py-20">
       <div className="container mx-auto px-4 sm:px-6 md:px-8">
@@ -62,16 +79,15 @@ const Hero = () => {
               >
                 Get In Touch
               </motion.a>
-              <motion.a
-                href="/resume.pdf"
-                download
+              <motion.button
+                onClick={handleDownloadResume}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-6 sm:px-8 py-2.5 sm:py-3 border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-black transition-colors cursor-pointer flex items-center justify-center gap-2 text-sm sm:text-base"
               >
                 <FaDownload />
                 Download Resume
-              </motion.a>
+              </motion.button>
             </motion.div>
           </motion.div>
 
