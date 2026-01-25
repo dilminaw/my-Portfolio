@@ -5,6 +5,8 @@ import project3 from "../assets/projects/orginal.mp4";
 import project4 from "../assets/projects/Untitled-1.png";
 import project5 from "../assets/projects/Untitled-2.png";
 import project6 from "../assets/projects/Video Project.mp4";
+import zombieImage from "../assets/projects/Zombie Wallpapers 5.jpg";
+import zombieVideo from "../assets/projects/0001-1800.mp4";
 
 export const HERO_CONTENT = `Hi, I'm Dilmina Thakshila, a student of the University of Sri Jayewardenepura, currently pursuing a BICT degree with a specialization in Multimedia. I'm passionate about creative design, motion graphics, branding, and visual content creation.
 
@@ -59,6 +61,24 @@ export const EXPERIENCES = [
 ];
 
 export const PROJECTS = [
+  {
+    title: "Zombie Game",
+    image: zombieImage,
+    type: "image",
+    description:
+      "A zombie-themed 3D game developed with Unity Engine (Version 2019.4.41f2) featuring character animations from Mixamo. This project demonstrates skills in 3D game development, Unity engine mechanics, and character animation integration. Built using Unity assets and custom implementations, showcasing problem-solving and iterative development in game creation.",
+    technologies: ["Unity", "Unity 2019.4.41f2", "C#", "Mixamo", "3D Game Development", "Character Animation", "Game Development"],
+    isIncomplete: true,
+  },
+  {
+    title: "Blender Environment Project",
+    image: zombieImage,
+    video: zombieVideo,
+    type: "video",
+    description:
+      "A vibrant low-poly 3D environment created in Blender featuring a charming stylized landscape. The scene includes a detailed house with animated smoke effects, various stylized trees, a colorful car, and atmospheric elements. This project showcases expertise in low-poly modeling, environment composition, animation, and creating visually appealing 3D spaces with a clean, modern aesthetic.",
+    technologies: ["Blender", "3D Modeling", "Environment Design", "Low-Poly Art", "Animation", "Rendering"],
+  },
   {
     title: "Creative Design Collection",
     image: project1,
